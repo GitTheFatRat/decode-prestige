@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"pisstige","name":"","version":"0.1","environment":"*","entrypoints":{"main":["dev.zprestige.prestige.client.Prestige"]},"mixins":["prestige.mixins.json"],"accessWidener":"prestige.accesswidener","depends":{"fabricloader":"\u003e\u003d0.15.0","fabric-api":"*","minecraft":"\u003e\u003d1.20.3","java":"\u003e\u003d17"}}
